@@ -1,0 +1,18 @@
+# build outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/
+
+# local config and logs
+db-config.cmd
+*.log
+backend/storage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
